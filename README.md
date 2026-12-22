@@ -12,7 +12,13 @@ Based in Noida, Uttar Pradesh, our team works on customer-facing platforms, busi
 
 ## Work with us
 
-Explore [our services](https://kodeversesolutions.com/services) or [contact Kodeverse Solutions](https://kodeversesolutions.com/contact) to discuss your project requirements, budget and timeline.
+- [Website development](https://kodeversesolutions.com/services/website-development) for business sites, redesigns and enquiry flows.
+- [Web application development](https://kodeversesolutions.com/services/web-application-development) for customer portals and online booking systems.
+- [Mobile app development](https://kodeversesolutions.com/services/mobile-app-development) for Android and iOS projects.
+- [Custom software development](https://kodeversesolutions.com/services/custom-software-development) for internal tools and modernization.
+- [API integration and automation](https://kodeversesolutions.com/services/api-integration-automation) for connecting business systems.
+
+[Contact Kodeverse Solutions](https://kodeversesolutions.com/contact) to discuss your project requirements, budget and timeline.
 
 - Website: https://kodeversesolutions.com/
 - Business email: info@kodeversesolutions.com
